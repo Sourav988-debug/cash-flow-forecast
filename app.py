@@ -379,7 +379,7 @@ elif page == "🔮 Forecast":
     ))
     # Divider line
     last_hist = history["ds"].iloc[-1]
-    fig.add_vline(x=last_hist, line_dash="dash", line_color="#475569",
+    fig.add_vline(x=str(last_hist), line_dash="dash", line_color="#475569",
                   annotation_text="Forecast Start", annotation_font_color="#64748b")
 
     fig.update_layout(**CHART_LAYOUT, height=420,
