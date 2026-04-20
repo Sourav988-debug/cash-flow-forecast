@@ -1,0 +1,5 @@
+{
+  "shareCredentialsVersion": 1,
+  "endpoint": "https://localhost/delta-sharing/",
+  "bearerToken": "SIMULATED_TOKEN_ABC123"
+}

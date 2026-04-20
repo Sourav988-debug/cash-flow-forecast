@@ -1,0 +1,19 @@
+artifact_path: file:C:/Users/KIIT0001/cash_flow_forecast/mlruns/1/models/m-ce73930d697c4ff2b3518515ac9d1963/artifacts
+flavors:
+  python_function:
+    cloudpickle_version: 3.1.2
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.14.3
+    streamable: false
+mlflow_version: 3.11.1
+model_id: m-ce73930d697c4ff2b3518515ac9d1963
+model_size_bytes: 5839507
+model_uuid: m-ce73930d697c4ff2b3518515ac9d1963
+prompts: null
+run_id: 518c24b07aea48f581d666bb9987dbe9
+utc_time_created: '2026-04-20 21:29:23.336416'
